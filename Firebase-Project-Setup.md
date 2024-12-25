@@ -1,6 +1,3 @@
-
-# Firebase Project Setup Guide
-
 ## Table of Contents
 1. [Creating a Firebase Project](#creating-a-firebase-project)
 2. [Registering an Android App](#registering-an-android-app)
