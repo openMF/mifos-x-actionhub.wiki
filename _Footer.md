@@ -1,3 +1,4 @@
+- [App Singing](https://developer.android.com/studio/publish/app-signing)
 - [Firebase Project Setup](https://firebase.google.com/docs/android/setup#create-firebase-project)
 - [Firebase Service Account](https://firebase.google.com/docs/app-distribution/authenticate-service-account?platform=android)
 - [Fastlane](https://docs.fastlane.tools/)
