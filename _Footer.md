@@ -1,0 +1,5 @@
+- [Firebase Project Setup](https://firebase.google.com/docs/android/setup#create-firebase-project)
+- [Firebase Service Account](https://firebase.google.com/docs/app-distribution/authenticate-service-account?platform=android)
+- [Fastlane](https://docs.fastlane.tools/)
+- [Fastlane Android Setup](https://docs.fastlane.tools/getting-started/android/setup/)
+- [Fastlane iOS Setup](https://docs.fastlane.tools/getting-started/ios/setup/)
