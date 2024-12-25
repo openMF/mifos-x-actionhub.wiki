@@ -1,3 +1,16 @@
+## Table of Contents
+
+- [Prerequisites](https://github.com/openMF/mifos-mobile-github-actions/wiki/Play-Console-Setup/_edit#prerequisites)
+- [Creating Service Account](https://github.com/openMF/mifos-mobile-github-actions/wiki/Play-Console-Setup/_edit#creating-service-account)
+ - [CI/CD Integration](https://github.com/openMF/mifos-mobile-github-actions/wiki/Play-Console-Setup/_edit#cicd-integration)
+
+## Prerequisites
+
+- Google Play Console admin access
+- Google Cloud Console access
+- An existing app in the Google Play Console
+- Owner or administrator role in Play Console
+
 ## Creating Service Account
 
 > \[!TIP]
@@ -66,3 +79,29 @@ package_name("my.package.name")
 ```
 
 The path is relative to where you normally run fastlane.
+
+---
+
+## CI/CD Integration
+
+### GitHub Actions Setup
+
+1. **Encode Service Account Key**
+   
+   On macOS/Linux:
+   ```bash
+   base64 -i path/to/play-console-service-account.json
+   ```
+
+   On Windows (PowerShell):
+   ```powershell
+   [Convert]::ToBase64String([System.IO.File]::ReadAllBytes("path/to/play-console-service-account.json"))
+   ```
+
+   Or navigate to the website to encode or decode file [here](https://www.base64decode.org/)
+
+2. **Store in GitHub Secrets**
+   - Go to repository Settings > Secrets and variables > Actions
+   - Add new repository secret:
+     - Name: `PLAY_STORE_CREDENTIALS`
+     - Value: Base64 encoded service account JSON
