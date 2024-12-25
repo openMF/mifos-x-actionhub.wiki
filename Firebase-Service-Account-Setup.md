@@ -63,7 +63,7 @@
    [Convert]::ToBase64String([System.IO.File]::ReadAllBytes("path/to/service-account-key.json"))
    ```
    
-   Or web navigate to the website to encode or decode [here](https://www.base64decode.org/)
+   Or navigate to the website to encode or decode [here](https://www.base64decode.org/)
 
 2. **Add to GitHub Secrets**
    - Go to your GitHub repository
