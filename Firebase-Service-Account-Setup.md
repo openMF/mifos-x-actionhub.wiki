@@ -1,5 +1,3 @@
-# Firebase Service Account Setup Guide for CI/CD
-
 ## Table of Contents
 1. [Creating a Service Account](#creating-a-service-account)
 2. [Setting up Service Account in CI](#setting-up-service-account-in-ci)
